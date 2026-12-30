@@ -1,0 +1,82 @@
+/* 澄舟售后 · 设计令牌
+   framed-sheet（seed 1123953997）骨架 + 品牌蓝白映射。
+   框架冷蓝灰、白色工作表、发丝边、无静置阴影；蓝色只用于主操作、选中标记与数据。 */
+:root {
+  color-scheme: light;
+
+  /* grounds & surfaces */
+  --ground: #f2f5fa;
+  --surface: #ffffff;
+  --raised: #f5f7fb;
+  --active: #e8eef7;
+  --border: #e3e8f0;
+  --rule: #edf1f6;
+  --control: #cfd6e2;
+
+  /* ink */
+  --text: #101828;
+  --muted: #4b5667;
+  --faint: #5c6779;
+  --ink: var(--text);
+
+  /* brand & data */
+  --accent: #1d5fbf;
+  --accent-strong: #174c9a;
+  --accent-soft: #eaf1fd;
+  --accent-soft-2: #dbe8fb;
+  --primary: #1d5fbf;
+  --primary-ink: #ffffff;
+
+  /* semantic status */
+  --positive: #1e7b4f;
+  --negative: #c4242a;
+  --warning: #92400e;
+  --pill-positive-bg: #e4f6ec;
+  --pill-positive-ink: #145c3a;
+  --pill-negative-bg: #ffecea;
+  --pill-negative-ink: #9b1c22;
+  --pill-warning-bg: #fff6e5;
+  --pill-warning-ink: #8a4b08;
+  --pill-neutral-bg: #e9eef5;
+  --pill-neutral-ink: #344054;
+
+  /* charts */
+  --chart-1: #1d5fbf;
+  --chart-2: #86a9e6;
+  --chart-3: #b7791f;
+  --chart-muted: #c9d4e4;
+  --chart-mark: #101828;
+  --chart-track: #dbe3ef;
+  --chart-span: 0.07;
+  --grid: #e6ebf3;
+  --axis-ink: #5b6676;
+
+  /* geometry */
+  --radius-card: 8px;
+  --radius-control: 6px;
+  --radius-sheet: 16px;
+  --sheet-inset: 8px;
+  --sidebar-width: 228px;
+  --topbar-height: 48px;
+  --pad: 24px;
+  --card-pad: 20px;
+  --gap: 24px;
+  --control-height: 32px;
+  --row-height: 48px;
+  --nav-row: 34px;
+
+  /* type */
+  --font: "IBM Plex Sans", "PingFang SC", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+  --mono: "IBM Plex Mono", "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  --fs-title: 22px;
+  --fs-section: 16px;
+  --fs-kpi: 28px;
+  --fs-body: 14px;
+  --fs-small: 12px;
+
+  /* motion: feedback only */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --t-press: 120ms;
+  --t-hover: 160ms;
+  --t-ui: 220ms;
+}

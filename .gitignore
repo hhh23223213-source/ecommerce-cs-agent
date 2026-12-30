@@ -1,0 +1,28 @@
+node_modules
+dist
+dist-ssr
+*.local
+.DS_Store
+.taste-skill
+coverage
+*.log
+
+*.tsbuildinfo
+
+# backend (FastAPI + local SQLite)
+backend/.venv/
+backend/.env
+backend/data/*.db
+backend/data/*.db-*
+backend/**/__pycache__/
+backend/.pytest_cache/
+backend/**/*.pyc
+
+# 本地 AI / 检查工具产物
+.workbuddy/
+
+# 个人材料与设计文档（不上传）
+*.miora
+docs/电商售后客服Agent_项目设计与实施文档.md
+docs/面试演示脚本.md
+电商售后客服Agent_项目设计与实施文档.md
